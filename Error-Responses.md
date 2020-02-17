@@ -7,7 +7,7 @@ If there are invalid or missing data items on request, webpi will respond with 4
 ### Response Body Syntax
 
 body syntax:
-```json
+```text
 {
     "errors": [
         "error_text1",
@@ -18,7 +18,7 @@ body syntax:
 ```
 
 error text syntax:
-```
+```text
 missing [type] [item]
 wrong [type] [item]
 ```
