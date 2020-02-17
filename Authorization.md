@@ -10,4 +10,4 @@ Authorization: Token {your_token}
 
 Client could retrieve the token from POST `/auth` endpoint.
 
-Client should provide body(username and password) for the token.
+Client should include body(username and password) on request to retrieve the token.
