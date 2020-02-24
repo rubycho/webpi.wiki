@@ -1,10 +1,9 @@
 ## How to install on PI
 
-1. Clone to /home/pi and checkout master.
+1. Clone to /home/pi.
     ```bash
     /home/pi$ git clone https://github.com/rubycho/webpi
     /home/pi$ cd webpi
-    /home/pi/webpi$ git checkout master
     ```
 1. Check environment variables.
     ```bash
