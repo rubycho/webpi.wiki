@@ -19,7 +19,7 @@
 
 ## Apache Related Operations on Installation
 
-WebPi does below operations to enable webpi on apache2.
+Below operations are done to enable webpi on apache2.
 
 1. Append `. /home/pi/webpi/.envs/.env.prod` on `/etc/apache2/envvars` to set environment variables.
 1. Copy `.prod/webpi.conf` on `/etc/apache2/sites-available`.
