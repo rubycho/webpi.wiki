@@ -10,7 +10,7 @@
     /home/pi/webpi$ vi .envs/.env.prod
     # do something
     ```
-1. Clone and checkout as master branch and run the following:
+1. And run the following:
     ```bash
     /home/pi/webpi$ .script/install.sh
     ```
