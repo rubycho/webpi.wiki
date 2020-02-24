@@ -3,11 +3,12 @@
 1. Clone to /home/pi and checkout master.
     ```bash
     /home/pi$ git clone https://github.com/rubycho/webpi
-    /home/pi$ git checkout master
+    /home/pi$ cd webpi
+    /home/pi/webpi$ git checkout master
     ```
 1. Check environment variables.
     ```bash
-    /home/pi$ vi .envs/.env.prod
+    /home/pi/webpi$ vi .envs/.env.prod
     # do something
     ```
 1. Clone and checkout as master branch and run the following:
