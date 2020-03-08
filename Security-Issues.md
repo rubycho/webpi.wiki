@@ -1,6 +1,6 @@
 ## SSL Certificate
 
-WebPI install script runs openssl, to create self-signed certificate, and will be applied on server.
+WebPI install script runs openssl, to create self-signed certificate, and is applied on server.
 
 Note that is **self-signed**.
 
