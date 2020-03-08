@@ -24,3 +24,11 @@ Below operations are done to enable webpi on apache2.
 1. Append `. /home/pi/webpi/.envs/.env.prod` on `/etc/apache2/envvars` to set environment variables.
 1. Copy `.prod/webpi.conf` on `/etc/apache2/sites-available`.
 1. Ensite webpi and restart apache2.
+
+## Use it with client
+
+You can use webpi-app(SPA Client) to communicate with your installed WebPI.
+
+Check the [repository](https://github.com/rubycho/webpi-app).
+
+You'll need to edit `CORS_ORIGIN_WHITELIST` on `.envs/.env.prod`.
