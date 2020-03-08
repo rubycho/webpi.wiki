@@ -1,3 +1,5 @@
+Check the security issues before installation.
+
 ## How to install on PI
 
 1. Clone to /home/pi.
