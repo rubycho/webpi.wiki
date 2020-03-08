@@ -29,4 +29,4 @@ Below operations are done to enable webpi on apache2.
 
 You can use webpi-app(SPA Client) to communicate with your installed WebPI. Check the [repository](https://github.com/rubycho/webpi-app).
 
-You'll need to edit `CORS_ORIGIN_WHITELIST` on `.envs/.env.prod`.
+You'll need to edit `CORS_ORIGIN_WHITELIST` on `.envs/.env.prod` and restart the WebPI.
